@@ -755,7 +755,7 @@ export function OnboardingWizard() {
                             value={cwd}
                             onChange={(e) => setCwd(e.target.value)}
                           />
-                          <ChoosePathButton />
+                          <ChoosePathButton onSelect={(v) => setCwd(v)} />
                         </div>
                       </div>
                       <div>

@@ -341,7 +341,7 @@ export function NewProjectDialog() {
                   onChange={(e) => setWorkspaceLocalPath(e.target.value)}
                   placeholder="/absolute/path/to/workspace"
                 />
-                <ChoosePathButton />
+                <ChoosePathButton onSelect={(v) => setWorkspaceLocalPath(v)} />
               </div>
             </div>
           )}

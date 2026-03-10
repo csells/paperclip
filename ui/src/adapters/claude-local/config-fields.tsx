@@ -44,7 +44,13 @@ export function ClaudeLocalConfigFields({
           className={inputClass}
           placeholder="/absolute/path/to/AGENTS.md"
         />
-        <ChoosePathButton />
+        <ChoosePathButton
+          onSelect={(v) =>
+            isCreate
+              ? set!({ instructionsFilePath: v })
+              : mark("adapterConfig", "instructionsFilePath", v || undefined)
+          }
+        />
       </div>
     </Field>
   );

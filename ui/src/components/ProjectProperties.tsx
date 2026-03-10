@@ -444,7 +444,7 @@ export function ProjectProperties({ project, onUpdate }: ProjectPropertiesProps)
                   onChange={(e) => setWorkspaceCwd(e.target.value)}
                   placeholder="/absolute/path/to/workspace"
                 />
-                <ChoosePathButton />
+                <ChoosePathButton onSelect={(v) => setWorkspaceCwd(v)} />
               </div>
               <div className="flex items-center gap-2">
                 <Button
